@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692781993322",
+    "project_id": "kotlin-firebase-dae54",
+    "storage_bucket": "kotlin-firebase-dae54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692781993322:android:46bebd255bba71dbe5a913",
+        "android_client_info": {
+          "package_name": "edu.udb.firebase_daniel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0S1tHsTvZwYn81Gnb14DaBQY3GLOEM8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
